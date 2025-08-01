@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+openai
+pandas
+numpy
+scikit-learn
+lazypredict
+pycaret
+plotly
+shap
+python-multipart
+reportlab
+pdfkit
+httpx
